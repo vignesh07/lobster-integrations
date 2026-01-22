@@ -1,0 +1,16 @@
+{
+  "name": "lobster",
+  "description": "Publish Lobster workflows inside OpenCode's /lobster command.",
+  "trigger": "/lobster",
+  "command": "lobster-slash --slash-name /lobster --text \"{{INPUT}}\"",
+  "timeoutSeconds": 180,
+  "env": {
+    "CLAWD_URL": "http://127.0.0.1:8291",
+    "CLAWD_TOKEN": "${CLAWD_TOKEN:-}"
+  },
+  "examples": [
+    "workflow email.triage max=10",
+    "list",
+    "resume <token> approve=yes"
+  ]
+}

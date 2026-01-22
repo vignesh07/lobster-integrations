@@ -1,0 +1,16 @@
+{
+  "name": "lobster",
+  "description": "Run Lobster workflows as a Codex CLI slash command with approvals handled out-of-band.",
+  "trigger": "/lobster",
+  "command": "lobster-slash --slash-name /lobster --text \"{{INPUT}}\"",
+  "timeoutSeconds": 180,
+  "env": {
+    "CLAWD_URL": "http://127.0.0.1:8291",
+    "CLAWD_TOKEN": "${CLAWD_TOKEN:-}"
+  },
+  "examples": [
+    "workflow email.triage max=20",
+    "resume <token> approve=yes",
+    "exec --json --shell 'echo [1,2,3]' | json"
+  ]
+}

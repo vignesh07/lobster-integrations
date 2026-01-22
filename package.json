@@ -1,0 +1,15 @@
+{
+  "name": "lobster-integrations",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "description": "Optional Lobster integrations that are not Clawdbot-first (e.g. Gmail via gog).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vignesh07/lobster-integrations.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
